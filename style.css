@@ -1,0 +1,53 @@
+.hero-section {
+  background: linear-gradient(rgba(0,0,0,0.7), rgba(0,0,0,0.7)),
+    url('https://cdn.shopify.com/s/files/1/1158/2192/products/One-Piece-Straw-Hat-Pirate-Crew-Decal_720x.jpg') center/cover no-repeat;
+  min-height: 80vh;
+  display: flex;
+  align-items: center;
+}
+
+/* Devil Fruit Images */
+.fruit-img {
+  height: 180px;
+  object-fit: cover;
+}
+
+/* Card hover lift */
+.card {
+  transition: transform 0.2s, box-shadow 0.2s;
+}
+.card:hover {
+  transform: translateY(-5px);
+  box-shadow: 0 8px 20px rgba(0,0,0,0.15) !important;
+}
+
+/* Button hover scale */
+.btn-warning {
+  transition: transform 0.15s;
+}
+.btn-warning:hover {
+  transform: scale(1.04);
+}
+
+/* Like button */
+.like-btn {
+  border: none;
+  background: none;
+  font-size: 1.1rem;
+  cursor: pointer;
+  padding: 0;
+}
+
+/* Carousel Slides */
+.slide-box {
+  height: 350px;
+}
+
+.slide-red   { background-color: #c0392b; }
+.slide-green { background-color: #27ae60; }
+.slide-blue  { background-color: #1a2e4a; }
+
+.slide-img {
+  max-height: 280px;
+  object-fit: contain;
+}
